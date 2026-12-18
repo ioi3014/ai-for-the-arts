@@ -19,4 +19,5 @@ This notebook demonstrates my understanding of Python programming through introd
 How to navigate
 Open the notebook corresponding to the assessment criterion you wish to explore. Each notebook contains an introduction, selected task showcases with supporting evidence, and a concluding reflection. Each task showcase includes a task description, what I did, what I produced, and what skills, knowledge or understanding it demonstrates.
 
-
+Acknowledgement of AI usage 
+I acknowledge the use of Microsoft Copilot Chat (Microsoft 365) to support my understanding of programming and machine-learning concepts, assist with code generation and debugging, and help develop, structure and refine drafts of my portfolio. I reviewed and adapted the AI-generated suggestions, tested the code and selected the material included in my final submission.
